@@ -2,7 +2,7 @@
 
 ## 🧩 Problem Statement  
 
-Households often misjudge their financial literacy — either **overestimating** or **underestimating** their abilities.  
+Households often misjudge their financial literacy either **overestimating** or **underestimating** their abilities.  
 This **confidence gap** can result in:  
 
 - 💳 Excessive debt  
